@@ -1,0 +1,249 @@
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ========================================
+   PORTFOLIO COLOR PALETTE
+======================================== */
+
+:root {
+  /* Green palette */
+  --porto-green-100: #DCFCE7;
+  --porto-green-200: #BBF7D0;
+  --porto-green-300: #86EFAC;
+  --porto-green-400: #22C55E;
+  --porto-green-500: #15803D;
+  --porto-green-600: #14532D;
+
+  /* Neutral palette */
+  --porto-neutral-100: #F7FAF7;
+  --porto-neutral-200: #FFFFFF;
+  --porto-neutral-300: #DCE7DE;
+  --porto-neutral-400: #1F3326;
+
+  /* ========================================
+     SEMANTIC COLORS
+  ======================================== */
+
+  /* Background & Text */
+  --porto-background: var(--porto-neutral-100);
+  --porto-foreground: var(--porto-neutral-400);
+
+  /* Primary */
+  --porto-primary: var(--porto-green-500);
+  --porto-primary-foreground: #ffffff;
+
+  /* Secondary */
+  --porto-secondary: var(--porto-neutral-100);
+  --porto-secondary-foreground: var(--porto-green-300);
+
+  /* Card */
+  --porto-card: var(--porto-neutral-200);
+  --porto-card-foreground: var(--porto-neutral-400);
+
+  /* Muted */
+  --porto-muted: var(--porto-neutral-300);
+  --porto-muted-foreground: var(--porto-green-400);
+
+  /* Accent */
+  --porto-accent: var(--porto-green-200);
+  --porto-accent-foreground: var(--porto-green-500);
+
+  /* Border & Input */
+  --porto-border: var(--porto-neutral-300);
+  --porto-input: var(--porto-neutral-300);
+  --porto-ring: var(--porto-green-300);
+
+  /* Additional */
+  --porto-success: #4F8A62;
+  --porto-warning: #D6A34A;
+  --porto-danger: #C75C5C;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+/* ========================================
+   TAILWIND THEME
+======================================== */
+
+@theme {
+  /* Green palette */
+  --color-porto-green-100: var(--porto-green-100);
+  --color-porto-green-200: var(--porto-green-200);
+  --color-porto-green-300: var(--porto-green-300);
+  --color-porto-green-400: var(--porto-green-400);
+  --color-porto-green-500: var(--porto-green-500);
+
+  /* Neutral palette */
+  --color-porto-neutral-100: var(--porto-neutral-100);
+  --color-porto-neutral-200: var(--porto-neutral-200);
+  --color-porto-neutral-300: var(--porto-neutral-300);
+  --color-porto-neutral-400: var(--porto-neutral-400);
+  --color-porto-neutral-500: var(--porto-neutral-500);
+
+  /* Semantic colors */
+  --color-porto-background: var(--porto-background);
+  --color-porto-foreground: var(--porto-foreground);
+
+  --color-porto-primary: var(--porto-primary);
+  --color-porto-primary-foreground: var(--porto-primary-foreground);
+
+  --color-porto-secondary: var(--porto-secondary);
+  --color-porto-secondary-foreground: var(--porto-secondary-foreground);
+
+  --color-porto-card: var(--porto-card);
+  --color-porto-card-foreground: var(--porto-card-foreground);
+
+  --color-porto-muted: var(--porto-muted);
+  --color-porto-muted-foreground: var(--porto-muted-foreground);
+
+  --color-porto-accent: var(--porto-accent);
+  --color-porto-accent-foreground: var(--porto-accent-foreground);
+
+  --color-porto-border: var(--porto-border);
+  --color-porto-input: var(--porto-input);
+  --color-porto-ring: var(--porto-ring);
+
+  --color-porto-success: var(--porto-success);
+  --color-porto-warning: var(--porto-warning);
+  --color-porto-danger: var(--porto-danger);
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--porto-background);
+  color: var(--porto-foreground);
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
