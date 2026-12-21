@@ -1,6 +1,6 @@
 type CardProps ={
     children: React.ReactNode;
-    bgColor?: "secondary" | "primary" | "transparent";
+    bgColor?: "primary" | "secondary" | "tertiary" | "transparent";
     outlined?: "primary" | "secondary";
     shadow?: boolean;
     className?: string;
@@ -13,7 +13,7 @@ export default function Card ({
     shadow= true,
     className= "",
 }: CardProps ) {
-    const styles: string[] = ["p-6", "rounded-xl"]
+    const styles: string[] = ["p-1", "rounded-xl"]
 
     if (bgColor === "secondary")
         styles.push("bg-porto-secondary")
@@ -21,14 +21,17 @@ export default function Card ({
     if (bgColor === "primary")
         styles.push("bg-porto-primary")
 
+    if(bgColor === "tertiary")
+        styles.push("bg-porto-neutral-100")
+
     if (bgColor === "transparent")
         styles.push("bg-transparent")
 
     if (outlined === "primary")
-        styles.push("border", "border", "border-porto-primary")
+        styles.push("border", "border", "border-porto-neutral-300")
 
     if (outlined === "secondary")
-        styles.push("border", "border", "border-porto-secondary")
+        styles.push("border", "border", "border-porto-neutral-300")
 
     if (shadow)
         styles.push("shadow-xl")

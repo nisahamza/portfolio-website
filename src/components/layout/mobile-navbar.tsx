@@ -17,17 +17,17 @@ export default function MobileNavbar() {
                     </a>
                 </li>
                 <li>
-                    <a href="/project">
+                    <a href="#project">
                         <LuBriefcaseBusiness size={25} className="text-green-700 pointer-events-none" />
                     </a>
                 </li>
                 <li>
-                    <a href="/project">
+                    <a href="#learning-journey">
                         <PiCertificate size={25}  strokeWidth={4.5} className="text-green-700 pointer-events-none" />
                     </a>
                 </li>
                 <li>
-                    <a href="/contact">
+                    <a href="#contact">
                         <LuMail size={25} className="text-green-700 pointer-events-none" />
                     </a>
                 </li>

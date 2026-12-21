@@ -1,5 +1,5 @@
 'use client'
-import LogoLoop from '@/components/ui/LogoLoop';
+import LogoLoop from '@/components/ui/LogoLoop.component';
 import { 
     SiNextdotjs, 
     SiReact, 
@@ -18,6 +18,7 @@ import {
 const techLogos = [
     { node: <SiNextdotjs />, title: "Next JS", hoverColor: "#00011F"},
     { node: <SiReact />, title: "React", hoverColor: "#61dafb" },
+    { node: <SiReact />, title: "React Native", hoverColor: "#61dafb" },
     { node: <SiJavascript />, title: "JavaScript", hoverColor: "#F7DF1E" },
     { node: <SiHtml5 />, title: "HTML", hoverColor: "#E34F26" },
     { node: <SiTypescript />, title: "Typescript", hoverColor: "#3178C6" },
@@ -33,21 +34,23 @@ const techLogos = [
 
 export default function Skill() {
     return (
-        <section id="skill" className="bg-porto-primary">
-            <h1 className="text-3xl text-porto-background text-center font-semibold p-5">
-                Tools and I&apos;ve Worked With:
+        <section id="skill" className="bg-porto-secondary">
+            <h1 className="text-2xl text-center font-semibold pt-4">
+                Tools and Technologies I&apos;ve Worked With:
             </h1>
-            <div style={{ height: '140px', position: 'relative', overflow: 'hidden', padding: 30 }}>
+            <div style={{ height: '55px', position: 'relative', overflow: 'hidden', padding: 8}}
+            className="mx-5 md:mx-35">
                 <LogoLoop
                     logos={techLogos}
                     speed={100}
                     direction="left"
-                    logoHeight={48}
-                    gap={56}
+                    logoHeight={28}
+                    gap={20}
                     hoverSpeed={0}
                     scaleOnHover
+                    labels="inline"
                     ariaLabel="Technology partners"
-                    className="text-porto-background"
+                    className=""
                 />
             </div>
         </section>

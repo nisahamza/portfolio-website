@@ -21,12 +21,12 @@ export default function Sidebar() {
                     </a>
                 </li>
                 <li>
-                    <a href="#project" aria-label="Projects">
+                    <a href="#project" aria-label="Project">
                         <LuBriefcaseBusiness size={25} className="text-green-700 pointer-events-none" />
                     </a>
                 </li>
                 <li>
-                    <a href="#certificate" aria-label="Certificate">
+                    <a href="#learning-journey" aria-label="Learning Journey">
                         <PiCertificate size={25}  strokeWidth={4.5} className="text-green-700 pointer-events-none" />
                     </a>
                 </li>

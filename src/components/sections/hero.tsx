@@ -7,7 +7,7 @@ import Button from '@/components/ui/button.component';
 export default function Hero() {
   const router = useRouter();
   return (
-    <section id="hero" className="flex min-h-screen">
+    <section id="hero" className="flex min-h-screen bg-porto-secondary">
       <img
         src="/abstract_1.svg"
         className="absolute top-0 md:left-0 h-50  w-auto z-0 pointer-events-none"
