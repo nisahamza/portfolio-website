@@ -47,7 +47,7 @@ export default function Hero() {
               variant="primary"
               prefix={<BiArrowToBottom size={25} />}
             >
-              <a href="/CV_Femilia Zahrotun Nisa.pdf" download={"/CV_Femilia Zahrotun Nisa.pdf"}>
+              <a href="/CV - Femilia Zahrotun Nisa.pdf" download={"/CV - Femilia Zahrotun Nisa.pdf"}>
                 Download CV
               </a>
             </Button>
